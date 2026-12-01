@@ -1,190 +1,56 @@
-# Windows Administration Knowledge Base
+# Windows Knowledge Base
 
-## Overview
+A collection of technical documentation on supporting and administering Windows desktops and laptops. It records how Windows works, how it is configured, how common problems are diagnosed and fixed, and how administrative changes are made safely.
 
-This knowledge base provides practical documentation for **Windows desktop administration, Windows troubleshooting, system management, and endpoint support**.
+---
 
-It focuses primarily on **Windows 10 and Windows 11** environments and is designed as a technical reference for common Windows administration tasks encountered in IT Support, Service Desk, and desktop support roles.
+## About This Knowledge Base
 
-## Purpose
+The Windows Knowledge Base focuses on **Windows desktop administration and endpoint support** for Windows 10 and Windows 11.
 
-The purpose of this knowledge base is to provide structured technical guidance for:
+It complements the broader [IT Support Runbooks](../Runbooks/README.md) and the general IT Support Knowledge Base. The Runbooks give step-by-step procedures for common support tasks. This section goes deeper into the Windows operating system itself, covering the tools, settings, and technical concepts behind those procedures.
 
-- Windows desktop administration
-- Windows troubleshooting
-- System configuration
-- User and account management
-- Windows services
-- Event log analysis
-- Hardware and driver management
-- Windows Update
-- Storage management
-- Windows recovery
-- PowerShell administration
-- System security
-- Local configuration
-- Performance troubleshooting
+**Who is this for?**
+- **Non-technical readers:** An overview of how Windows support and administration is documented.
+- **Technical readers:** Reference material, commands, and troubleshooting methods for Windows endpoints.
+
+---
 
 ## Contents
 
-### Windows Administration
+| File | Description |
+|---|---|
+| _file-name.md_ | _One-line description_ |
 
-- [Windows 10 Administration](windows-10-administration.md)
-- [Windows 11 Administration](windows-11-administration.md)
-- [Windows Services Management](windows-services-management.md)
-- [Windows Computer Management](windows-computer-management.md)
-- [Windows Administrative Tools](windows-administrative-tools.md)
-- [Windows Group Policy Basics](windows-group-policy-basics.md)
-- [Windows Local Security Policy](windows-local-security-policy.md)
+---
 
-### Windows Diagnostics and Troubleshooting
+## Documentation Structure
 
-- [Windows Event Viewer](windows-event-viewer.md)
-- [Windows Device Manager](windows-device-manager.md)
-- [Windows Process Management](windows-process-management.md)
-- [Windows Resource Monitor](windows-resource-monitor.md)
-- [Windows System Information](windows-system-information.md)
-- [Windows Administration Troubleshooting Checklist](windows-administration-troubleshooting-checklist.md)
+Documents follow the standard Knowledge Base template where it applies:
 
-### Windows Update
+**Prerequisites → Troubleshooting / Implementation → Resolution → Verification → Prevention → Lessons Learned → References**
 
-- [Windows Update Administration](windows-update-administration.md)
-- [Windows Update Failure Troubleshooting](windows-update-failure-troubleshooting.md)
-- [PowerShell Windows Update Management](powershell-windows-update-management.md)
+Not every document uses every section.
 
-### System File and OS Repair
+---
 
-- [SFC and DISM System File Repair](sfc-and-dism-system-file-repair.md)
-- [Windows Boot Troubleshooting](windows-boot-troubleshooting.md)
-- [Windows Startup Repair](windows-startup-repair.md)
-- [Windows Safe Mode](windows-safe-mode.md)
-- [Windows System Restore](windows-system-restore.md)
-- [Windows Restore Points](windows-restore-points.md)
-- [Windows System Restore Troubleshooting](windows-system-restore-troubleshooting.md)
+## Safety and Security Considerations
 
-### Windows Recovery   -----
+Windows administration carries risks that the documentation is written to account for:
 
-- [Windows Recovery Environment](windows-recovery-environment.md)
-- [Windows Recovery Options](windows-recovery-options.md)
-- [Windows Reset and Reinstallation](windows-reset-and-reinstallation.md)
+- **Credential exposure:** Passwords, tokens, recovery keys, and other secrets are never included in documentation, scripts, screenshots, or logs.
+- **Registry modifications:** Registry changes are only documented with appropriate precautions, such as a backup or restore point.
+- **Administrative changes:** Changes should be tested and documented, including what was changed, why, and how to reverse it.
 
-### Users and Local Accounts
+Examples use fictional or sanitized information and are intended for controlled lab environments.
 
-- [Managing Local Users and Groups](managing-local-users-and-groups.md)
-- [Windows Profile Corruption](windows-profile-corruption.md)
-- [Windows Credential Manager](windows-credential-manager.md)
+> **Disclaimer:** This material is for education and professional development. Test commands and configurations in a safe environment before using them elsewhere.
 
-### Windows Registry and Configuration
-
-- [Windows Registry Basics](windows-registry-basics.md)
-- [Windows Environment Variables](windows-environment-variables.md)
-- [Windows Default Applications](windows-default-applications.md)
-- [Windows File Associations](windows-file-associations.md)
-- [Windows Hosts File](windows-hosts-file.md)
-
-### Task and Service Management
-
-- [Windows Task Scheduler](windows-task-scheduler.md)
-- [PowerShell Service Management](powershell-service-management.md)
-- [PowerShell Process Management](powershell-process-management.md)
-
-### Storage and Disk Management
-
-- [Windows Disk Management](windows-disk-management.md)
-- [Windows Storage Management](windows-storage-management.md)
-- [Windows Page File Management](windows-page-file-management.md)
-- [Windows Virtual Memory](windows-virtual-memory.md)
-
-### Networking
-
-- [Windows Network Configuration](windows-network-configuration.md)
-- [Windows IP Configuration](windows-ip-configuration.md)
-- [Windows Mapped Drives](windows-mapped-drives.md)
-- [Windows Shared Folder Permissions](windows-shared-folder-permissions.md)
-
-### Security
-
-- [Windows Firewall Management](windows-firewall-management.md)
-- [Windows File Permissions](windows-file-permissions.md)
-- [BitLocker Recovery](bitlocker-recovery.md)
-
-### Hardware and Drivers
-
-- [Windows Driver Management](windows-driver-management.md)
-- [Windows Device Enumeration](windows-device-enumeration.md)
-- [Windows Print Management](windows-print-management.md)
-
-### PowerShell and Command Line
-
-- [PowerShell Basics](powershell-basics.md)
-- [PowerShell System Administration](powershell-system-administration.md)
-- [PowerShell File and Folder Management](powershell-file-and-folder-management.md)
-- [PowerShell Process Management](powershell-process-management.md)
-- [PowerShell Service Management](powershell-service-management.md)
-- [PowerShell Event Log Management](powershell-event-log-management.md)
-- [PowerShell Windows Update Management](powershell-windows-update-management.md)
-- [Windows Command Prompt Basics](windows-command-prompt-basics.md)
-- [Windows Command Line Troubleshooting](windows-command-line-troubleshooting.md)
-
-### Windows System Configuration
-
-- [Windows Time and Date Synchronization](windows-time-and-date-synchronization.md)
-- [Windows Activation Troubleshooting](windows-activation-troubleshooting.md)
-
-## Documentation Standards
-
-Articles in this knowledge base should:
-
-- Use clear and descriptive titles
-- Focus on practical Windows administration tasks
-- Provide step-by-step procedures where appropriate
-- Include relevant commands and examples
-- Explain expected results
-- Identify common errors and symptoms
-- Include troubleshooting and verification steps
-- Use consistent terminology
-- Avoid unnecessary personal notes
-- Follow safe administrative practices
-- Clearly identify actions requiring elevated privileges
-
-## Supported Windows Versions
-
-The primary focus is:
-
-- Windows 10
-- Windows 11
-
-Procedures should identify version-specific differences when a command, setting, interface, or administrative process differs between Windows versions.
-
-## PowerShell and Command-Line Documentation
-
-PowerShell and Command Prompt articles should clearly distinguish between:
-
-- PowerShell commands
-- Command Prompt commands
-- Administrative commands
-- User-level commands
-
-Commands should be presented in code blocks and accompanied by sufficient context to explain their purpose and expected use.
-
-## Security Considerations
-
-Windows administration documentation should follow the principle of least privilege.
-
-Articles should avoid recommending unnecessary:
-
-- Administrator privileges
-- Security-control bypasses
-- Firewall disablement
-- Antivirus disablement
-- Credential exposure
-- Registry modifications without appropriate precautions
-
-Administrative changes should be tested and documented appropriately.
+---
 
 ## Knowledge Base Maintenance
 
-This knowledge base should be reviewed periodically to account for:
+Windows changes frequently, so this knowledge base is reviewed periodically to account for:
 
 - Windows updates
 - Windows 10 and Windows 11 changes
@@ -195,8 +61,8 @@ This knowledge base should be reviewed periodically to account for:
 - New troubleshooting methods
 - Organizational support standards
 
-## Scope
+---
 
-This knowledge base focuses on **Windows desktop administration and endpoint support**.
+## Status
 
-It complements the broader IT Support Runbooks and general IT Support Knowledge Base by providing deeper technical documentation for Windows operating systems.
+**Active and under development.** New documentation is added as the knowledge base grows.
